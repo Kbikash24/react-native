@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "582546076",
+    "project_id": "psquared-463805",
+    "storage_bucket": "psquared-463805.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582546076:android:b17837d58003d2dff8b359",
+        "android_client_info": {
+          "package_name": "com.vhub.preplabApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "582546076-1qmdh83c1lgjmgbi16hlimigispf7vo9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vhub.preplabApp",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "582546076-d0il49qv968a2vfgfejlorko3a45irlp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0gswc6JrkN9fi9iXJyXTb27kK-pseVNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "582546076-d0il49qv968a2vfgfejlorko3a45irlp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

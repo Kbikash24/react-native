@@ -20,8 +20,8 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.vhub.preplab",
-      "googleServicesFile": "./android/app/google-services.json"
+      "package": "com.vhub.preplabApp",
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "output": "static",
